@@ -1,5 +1,4 @@
-- 👋 Sou Maru0803
-- 👀 Faço bots para o discord
-- 🌱 Projeto Atual - https://www.abdl-babydreams.com.br
-- 💞️ Caso tenha interesse podemos trabalhar juntos 
-- 😄 Pronomes: ela/dela
+- Sou Maru
+- já fiz bots para o discord, quem sabe algum dia eu volte a fazer…
+- Projeto Pausado - https://www.abdl-babydreams.com.br 
+- Pronomes: ela/dela
